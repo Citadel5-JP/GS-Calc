@@ -1,8 +1,8 @@
 # GS-Calc
 A modern spreadsheet designed for efficient handling and analysis of large data sets.
 
-![Use your G.Sheets workbooks and templates with sparkline() functions without any limits.](https://citadel5.com/images/gsc22.1_scr1.png)
-![Browse and edit your data in configurable panes featuring various viewing/scrolling synchronization options.](https://citadel5.com/images/gsc20.9_scr1.png)
+![Use your G.Sheets workbooks and templates with sparkline() functions without any limits.](https://citadel5.com/images/gsc25_scr3.png)
+![Use pivot tables with up to 32 million rows.](https://citadel5.com/images/gsc25_scr6.png)
 
 ## 🚀 Key Features
 
